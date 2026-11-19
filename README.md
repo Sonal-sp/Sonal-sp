@@ -138,58 +138,6 @@ I believe the best way to learn technology is to **build with it.**
 
 ---
 
-# 🚀 Featured Projects
-
-## 🤖 Nova — AI Voice Assistant
-
-An AI-powered voice assistant project focused on conversational interaction and voice-based user experiences.
-
-**Focus:** Artificial Intelligence • Voice Interaction • Python
-
----
-
-## 📊 Data Science Portfolio
-
-A collection of practical data science and machine learning work exploring datasets, analysis, visualization, and predictive modelling.
-
-**Focus:** Data Science • Machine Learning • Data Analysis • Visualization
-
----
-
-## ⚡ mini_redis
-
-A lightweight asynchronous in-memory key-value database and cache built from scratch to explore how systems like Redis work internally.
-
-The project explores networking, TCP communication, asynchronous programming, protocol handling, and persistence.
-
-**Tech:** Rust • Tokio • TCP • RESP2 • Systems Programming
-
----
-
-## 🎬 Cine-AI
-
-An interactive movie-analysis application combining movie data with NLP-based sentiment analysis and external APIs.
-
-**Tech:** Python • Streamlit • NLP • TextBlob • TMDB API
-
----
-
-## 🌍 Geo-Insights
-
-An interactive geospatial visualization project focused on presenting geographical information through an engaging 3D web experience.
-
-**Tech:** JavaScript • Three.js • 3D Visualization • Web Development
-
----
-
-## 📸 My Cute Photobooth
-
-A browser-based photobooth experience using the user's camera to capture and manipulate images directly in the browser.
-
-**Tech:** React • JavaScript • WebRTC • Canvas API
-
----
-
 # 🧠 What I'm Learning
 
 ```text
